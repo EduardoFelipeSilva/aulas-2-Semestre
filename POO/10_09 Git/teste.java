@@ -1,7 +1,4 @@
 public class teste {
-    public teste(){
-        String nome, sobrenome;
-
-    
-    }
+    String nome, sobrenome;
 }
+
