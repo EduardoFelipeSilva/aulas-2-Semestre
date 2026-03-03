@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+</head>
+<body>
+    <!--
+    foi colocado em div para cada input para criar o efeito de pular linha ou deixar
+    o form empilhado, mas nao é uma pratica recomendada. é definido poucas DIVs dentro do <form>
+    -->
+    <a href="index.html">Voltar ao Inicio</a>
+
+    <form action="#" method="POST">
+    <!-- 
+    GET passa os dados atraves da url
+    POST  passa no corpo da requisição
+    -->
+        <div id="nome">
+        <label>Nome Completo</label>
+        <input type="text" name="nome">
+        </div>
+
+        <div id="data_nascimento">
+        <label>Data Nascimento</label>
+        <input type="date" name="data_nascimento">
+        </div>
+
+        <div id="sexo">
+        <label>Sexo</label>
+        <input type="radio" name="sexo" value="Maculino">Masculino
+        <input type="radio" name="sexo" value="Feminino">Feminino
+        </div>
+
+        <div id="escolaridadde">
+        <label>Escolaridade</label>
+        <select name="escolaridade" id="escolaridade">
+            <option value="fundamental">Fundamental</option>
+            <option value="medio">Ensino Médio</option>
+            <option value="superior">Ensino Superior</option>
+        </select>
+        </div>
+
+        <div id="comentarios">
+        <label>Comentários</label>
+        <textarea rows="5" name="comentarios"></textarea>
+        </div>
+
+        <div id="termos">
+        Aceita os termos <input type="checkbox" name="termos">
+        </div>
+
+        <input type="submit" value="Enviar">
+
+    </form>
+</body>
+</html>

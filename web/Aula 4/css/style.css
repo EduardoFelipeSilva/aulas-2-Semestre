@@ -1,0 +1,17 @@
+/* por variavel */
+
+:root{
+    --cor--texto: red;
+}
+
+h1 {
+    color:var(--cor--texto);
+}
+
+/* por tag tag{} */
+
+h2 {
+    font-size: 50px;
+    color: chartreuse;
+}
+
